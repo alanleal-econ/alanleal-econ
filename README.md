@@ -20,7 +20,6 @@ Sou economista (Ph.D., USP) focado em **comércio internacional**, **econometria
 - **`ncointtest` (Stata)** e **`ncointtest_matlab` (MATLAB)** — teste de **não-cointegração em frequência** (Souza et al., 2018), com ajuda (`.sthlp`) e exemplo.  
   ↳ Repos: [`alanleal-econ/ncointtest`](https://github.com/alanleal-econ/ncointtest) · [`alanleal-econ/ncointtest_matlab`](https://github.com/alanleal-econ/ncointtest_matlab)
 
-> Fixe (“**Pinned**”) os repositórios acima no seu perfil para aparecerem primeiro.
 
 ---
 
