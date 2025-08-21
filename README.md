@@ -1,68 +1,57 @@
 # Alan Leal — Trade • Spatial • Environment
-
 [Website](https://www.alanleal-econ.com) · [ORCID](https://orcid.org/0000-0002-1141-7747) · [Bluesky](https://bsky.app/profile/alanleal-econ.com) · [LinkedIn](https://br.linkedin.com/in/alanmarquesleal) · [X/Twitter](https://x.com/alanmarquesleal)
 
-Sou economista (Ph.D., USP) focado em **comércio internacional**, **econometria espacial** e **políticas ambientais**. Atuo como **Pesquisador Sênior** no **Climate Policy Initiative (CPI/PUC-Rio)**, com projetos em finanças sustentáveis e uso da terra. Neste perfil você encontra meus **pacotes**, **reprodutibilidades** e **materiais de ensino**.
+I am an economist (Ph.D., USP) focused on **international trade**, **spatial economics**, and **environmental policies**. I work as a **Senior Analyst** at the **Climate Policy Initiative (CPI/PUC-Rio)**, with projects in sustainable finance and land use. In this profile you'll find my **packages**, **reproducibility materials**, and **teaching resources**.
 
 ---
 
-## 🚀 Destaques (código)
-
-- **`comexTL` (R)** — pacote para **dados oficiais de comércio exterior do Brasil (ComexStat)** com foco em desempenho e análise municipal/UF, cache e Arrow/Parquet.  
-  ↳ Repo: [`alanleal-econ/comexTL`](https://github.com/alanleal-econ/comexTL) · [página do pacote](https://alanleal-econ.com/index.php/codes/comextl/)
-
-- **`InsumoProduto.jl` (Julia)** — **métodos de insumo-produto**: matriz A, **inversa de Leontief**, multiplicadores, índices de ligação e **extração hipotética** (regional/multirregional).  
+## 🚀 Highlights (code)
+- **`comexTL` (R)** — package for **official Brazilian foreign trade data (ComexStat)** focused on performance and municipal/state analysis, caching and Arrow/Parquet.  
+  ↳ Repo: [`alanleal-econ/comexTL`](https://github.com/alanleal-econ/comexTL) · [package page](https://alanleal-econ.com/index.php/codes/comextl/)
+- **`InsumoProduto.jl` (Julia)** — **input-output methods**: A matrix, **Leontief inverse**, multipliers, linkage indices, and **hypothetical extraction** (regional/multiregional).  
   ↳ Repo: [`alanleal-econ/InsumoProduto.jl`](https://github.com/alanleal-econ/InsumoProduto.jl)
-
-- **`SpatialEconometrics.jl` (Julia)** — estimadores ML para **SAR, SEM, SAC/SARAR** e efeitos.  
+- **`SpatialEconometrics.jl` (Julia)** — ML estimators for **SAR, SEM, SAC/SARAR** and effects.  
   ↳ Repo: [`alanleal-econ/SpatialEconometrics.jl`](https://github.com/alanleal-econ/SpatialEconometrics.jl)
-
-- **`ncointtest` (Stata)** e **`ncointtest_matlab` (MATLAB)** — teste de **não-cointegração em frequência** (Souza et al., 2018), com ajuda (`.sthlp`) e exemplo.  
+- **`ncointtest` (Stata)** and **`ncointtest_matlab` (MATLAB)** — **frequency-domain non-cointegration test** (Souza et al., 2018), with help (`.sthlp`) and examples.  
   ↳ Repos: [`alanleal-econ/ncointtest`](https://github.com/alanleal-econ/ncointtest) · [`alanleal-econ/ncointtest_matlab`](https://github.com/alanleal-econ/ncointtest_matlab)
 
+---
+
+## 📚 Research & Policy
+- **Trade & Environment** — EU-Mercosur, EUDR, deforestation and land use.  
+- **Sustainable finance** — instruments, rural credit and agriculture.  
+- **Codes & Notes** — **Research** and **Policy** sections on the website gather articles, working papers and essays.
+
+Quick reads:
+- **Papers & Conferences**: see the research page on the website.  
+- **Policy**: applied essays on trade, credit and sustainability.
 
 ---
 
-## 📚 Pesquisa & Policy
-
-- **Trade & Environment** — UE-Mercosul, EUDR, desmatamento e uso da terra.  
-- **Finanças sustentáveis** — instrumentos, crédito rural e agricultura.  
-- **Códigos & Notas** — seção **Research** e **Policy** no site reúnem artigos, working papers e ensaios.
-
-Leituras rápidas:
-- **Papers & Conferences**: veja a página de pesquisa no site.  
-- **Policy**: ensaios aplicados sobre comércio, crédito e sustentabilidade.
+## 🧑‍🏫 Teaching & Materials
+Workshops, tutorials and courses (Julia for economists, econometrics, glossaries, etc.). The **Teaching** section of the website organizes materials and links.
 
 ---
 
-## 🧑‍🏫 Ensino & Materiais
-
-Workshops, tutoriais e cursos (Julia para economistas, econometria, glossários, etc.). A seção **Teaching** do site organiza os materiais e links.
-
----
-
-## 🧩 Stack & ferramentas
-
-R · Julia · Python · Stata · QGIS/Geo · Arrow/Parquet · ML/causalidade (DML) · I-O & CGE · Painéis espaciais
+## 🧩 Stack & tools
+R · Julia · Python · Stata · QGIS/Geo · Arrow/Parquet · ML/causality (DML) · I-O & CGE · Spatial panels
 
 ---
 
-## 🤝 Como posso ajudar
-
-Pesquisa aplicada em:
-- **Dados e modelos de comércio exterior** (municípios, UFs, produtos SH/NCM)
-- **Avaliação de políticas públicas** (impactos regionais, EUDR, crédito)
-- **Econometria espacial** (SAR/SEM/SARAR, SLX), **I-O & CGE**
-- **Reprodutibilidade**: pacotes, pipelines e documentação
+## 🤝 How I can help
+Applied research in:
+- **Foreign trade data and models** (municipalities, states, HS/NCM products)
+- **Public policy evaluation** (regional impacts, EUDR, credit)
+- **Spatial econometrics** (SAR/SEM/SARAR, SLX), **I-O & CGE**
+- **Reproducibility**: packages, pipelines and documentation
 
 ---
 
-## 📬 Contato
-
-- Site: **[alanleal-econ.com](https://www.alanleal-econ.com)**
-- E-mail: **prof@alanleal-econ.com**
+## 📬 Contact
+- Website: **[alanleal-econ.com](https://www.alanleal-econ.com)**
+- Email: **prof@alanleal-econ.com**
 - Social: **Bluesky**, **LinkedIn**, **X/Twitter**
 
 ---
 
-<sub>© Alan Leal. Repositórios licenciados conforme indicado em cada projeto (geralmente MIT). Se usar códigos/idéias, cite os repositórios correspondentes.</sub>
+<sub>© Alan Leal. Repositories licensed as indicated in each project (usually MIT). If using codes/ideas, please cite the corresponding repositories.</sub>
